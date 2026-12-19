@@ -1,5 +1,7 @@
 # Remote Sensing Workflows
 
+[![Python checks](https://github.com/sadeghnejad1/Remote-Sensing-Workflows/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sadeghnejad1/Remote-Sensing-Workflows/actions/workflows/ci.yml) [![Releases](https://img.shields.io/github/v/release/sadeghnejad1/Remote-Sensing-Workflows)](https://github.com/sadeghnejad1/Remote-Sensing-Workflows/releases)
+
 An offline, dependency-free spectral-index workflow using artificial reflectance values.
 
 | Index | Formula |
@@ -11,6 +13,11 @@ An offline, dependency-free spectral-index workflow using artificial reflectance
 `data/reflectance.csv` includes pixel IDs, synthetic unitless band reflectances [0,1], and a valid flag. The valid flag represents a precomputed mask; it is not a real cloud-detection algorithm. Invalid pixels and zero denominators return JSON null.
 
 Run `python -m src.demo --output outputs/indices.json` to store the example output. In real Sentinel or Landsat workflows, band mapping, scaling, QA masking, resampling and alignment must be checked for each product before calculating indices. No satellite downloads, raster reprojection or Earth Engine authentication are required or implemented.
+
+## Example output
+
+![Actual demonstration output from the bundled synthetic sample](docs/demo.svg)
+
 
 ## Quick start
 
